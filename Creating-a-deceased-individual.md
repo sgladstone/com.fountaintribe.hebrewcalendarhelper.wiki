@@ -1,6 +1,6 @@
 To create a person that you want to track the yahrzeit date for, start by creating a CiviCRM individual contact in the usual way:  
 
-1. In the back office of CiviCRM, Click "Create New ... Individual"  
+1. In the back office of CiviCRM, Click "Create New ... Individual"  (or edit an existing individual)
 2. Fill in their first name, last name and any additional fields you prefer, such as nick name.
 3. In the demographics section, check the box labeled "is deceased" then fill in the English date of death.
 ![](http://fountaintribe.com/images/hebrewextension_wiki/demographics.png)
@@ -9,6 +9,3 @@ To create a person that you want to track the yahrzeit date for, start by creati
 
 After saving this contact, you will see the following at the bottom of their contact record:
 ![](http://fountaintribe.com/images/hebrewextension_wiki/deceased_contact.png)
-
-
-
