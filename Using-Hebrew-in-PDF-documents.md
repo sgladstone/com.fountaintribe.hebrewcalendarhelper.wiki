@@ -14,5 +14,6 @@
 
 ## Part 3) Tell CiviCRM to use wkhtmltopdf
 
-In the CiviCRM back office area, click "Administer ....  System Settings .... Misc."  
+In the CiviCRM back office area, click "Administer ....  System Settings .... Misc."  then fill in the absolute path to where wkhtmltopdf is located on the server.
+
 (Direct URL is http://something.org/civicrm/admin/setting/misc?reset=1 )
