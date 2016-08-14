@@ -1,6 +1,3 @@
-This template will produce output such as:
-
-
 
 `{dates.today___hebrew_trans}`
 
@@ -13,6 +10,8 @@ This template will produce output such as:
 
 
 ***
+**This template will produce output such as:**
+
 10 Av 5776
 
 Dear Herschel Goldstein,
