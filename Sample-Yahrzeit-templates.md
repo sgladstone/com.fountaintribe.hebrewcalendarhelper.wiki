@@ -20,3 +20,5 @@ This is to remind you the yahrzeit for Regina Barkman, your mother is approachin
 
 You should light a candle on: August 19, 2016 starting at sunset . Their date of death was 16 Av
 5771
+
+![](http://fountaintribe.com/images/hebrewextension_wiki/sample_pdf_yahrzeit_reminder.png)
