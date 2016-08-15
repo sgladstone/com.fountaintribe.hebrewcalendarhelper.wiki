@@ -4,22 +4,22 @@ Of course, in most situations, there is a mourner that wants to be notified of a
 
 In the CiviCRM back office:
 
-1) Go to the contact record for the mourner. (or go to the contact record of the deceased person)
-2) Click "Actions ... Add Relationship" and choose the "**yahrzeit observed** ..." relationship type and the other contact.
+1. Go to the contact record for the mourner. (or go to the contact record of the deceased person)
+2. Click "Actions ... Add Relationship" and choose the "**yahrzeit observed** ..." relationship type and the other contact.
 
 If you know how these 2 individuals are related/connected, then do the following:
 
 For example: someone is observing their parent's yahrzeit:
 
-1) Go to the contact record of the mourner.
-2) Click "Actions ... Add Relationship" 
-3) Choose the "child of ..." relationship type and the other contact is the deceased contact.
+1. Go to the contact record of the mourner.
+2. Click "Actions ... Add Relationship" 
+3. Choose the "child of ..." relationship type and the other contact is the deceased contact.
 
 OR 
 
-1) Go to the contact record of the deceased.
-2) Click "Actions ... Add Relationship"
-3) Choose the "parent of ..." relationship type and the other contact is the mourner.
+1. Go to the contact record of the deceased.
+2. Click "Actions ... Add Relationship"
+3. Choose the "parent of ..." relationship type and the other contact is the mourner.
 
 An example of a deceased contact:
 ![](http://fountaintribe.com/images/hebrewextension_wiki/deceased_relationships.png)
