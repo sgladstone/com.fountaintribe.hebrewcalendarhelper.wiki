@@ -13,6 +13,7 @@ The "Yahrzeit Search" is the recommended means of:
 * Creating various CRM smart groups
 * Sending hard-copy reminder letters to the mourners
 * Creating hard-copy lists of deceased names, mourner names to be read aloud during services
+* Sending an email to 50 or fewer mourners
 
 ## Tokens
 
