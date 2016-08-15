@@ -1,11 +1,17 @@
 ## We strongly suggest defining the following relationship types:
 
 **label a_b ----  label b_a**
+
 Cousin of ---- Cousin of
+
 Grandparent of ---- Grandchild of
+
 Step-parent of ---- Step-child of
+
 Partner of ---- Partner of
+
 Aunt of ---- Aunt is
+
 Uncle of ---- Uncle is
 
 ## Relationships and Gender
