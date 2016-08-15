@@ -2,11 +2,12 @@ To create a person that you want to track the yahrzeit date for, start by creati
 
 1. In the back office of CiviCRM, click "Create New ... Individual"  (or edit an existing individual)
 2. Fill in their first name, last name and any additional fields you prefer, such as nickname.
-3. In the demographics section, check the box labeled "is deceased" then fill in the English date of death.
+3. In the demographics section: It is not required, but it is strongly recommended to fill in "gender" for the deceased contact.  (Hint: your yahrzeit reminders will look better. It will say "mother" instead of "parent" if gender is known. )
+4. In the demographics section, check the box labeled "**is deceased**" then fill in the **English date of death**.
 ![](http://fountaintribe.com/images/hebrewextension_wiki/demographics.png)
-4. In the section "Extended Date Information" **choose yes or no for "Death Date before sunset"**. See screen print:
+5. In the section "Extended Date Information" **choose yes or no for "Death Date before sunset"**. See screen print:
 ![](http://fountaintribe.com/images/hebrewextension_wiki/before_sunset.png)
-5. It is not required, but it is strongly recommended to fill in "gender" for the deceased contact.  (Hint: your yahrzeit reminders will look better. It will say "mother" instead of "parent" if gender is known. )
+
 
 After saving this contact, you will see the following at the bottom of their contact record:
 ![](http://fountaintribe.com/images/hebrewextension_wiki/deceased_contact.png)
