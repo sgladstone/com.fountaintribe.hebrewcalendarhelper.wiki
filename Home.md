@@ -20,6 +20,10 @@ Whenever you are sending emails, creating a PDF document, or editing a message t
 
 Such as:![](http://fountaintribe.com/images/hebrewextension_wiki/choosing_a_yahrzeit_token.png)
 
+### Additional data for Individual Contacts
+
+![](http://fountaintribe.com/images/hebrewextension_wiki/deceased_contact.png)
+
 
 
 
