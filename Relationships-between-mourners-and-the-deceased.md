@@ -5,7 +5,9 @@ Of course, in most situations, there is a mourner that wants to be notified of a
 In the CiviCRM back office:
 
 1. Go to the contact record for the mourner. (or go to the contact record of the deceased person)
-2. Click "Actions ... Add Relationship" and choose the "**yahrzeit observed** ..." relationship type and the other contact.
+2. Click "Actions ... Add Relationship"
+3. Choose the "**yahrzeit observed** ..." relationship type and the other contact.
+4. Repeat steps 1-3 above for each mourner. 
 
 If you send a yahrzeit reminder to the mourner at this point, the token for "relationship" will simply say "loved one".  If you would prefer for the yahrzeit reminders to indicate how 2 people are connected, then follow the steps below:
 
