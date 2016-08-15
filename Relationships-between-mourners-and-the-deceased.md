@@ -1,6 +1,6 @@
 Technically it is not mandatory to have a mourner for every deceased person. Deceased people with no mourners will still be listed in the "Yahrzeit Search" area, and they are still normal CiviCRM contacts available on other searches and reports.  
 
-Of course, in most situations, there is a mourner that wants to be notified of an upcoming yahrzeit for one or more deceased people. To indicate which mourners are observing which yahrzeits do the following:
+Of course, in most situations there is a mourner that wants to be notified of an upcoming yahrzeit for one or more deceased people. To indicate which mourners are observing which yahrzeits do the following:
 
 In the CiviCRM back office:
 
