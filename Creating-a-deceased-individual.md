@@ -9,7 +9,7 @@ To create a person that you want to track the yahrzeit date for, start by creati
 ![](http://fountaintribe.com/images/hebrewextension_wiki/before_sunset.png)
 
 
-After saving this contact, you will see the following at the bottom of their contact record:
+After saving this contact, you will see the "Yahrzeit Dates" section at the bottom of their contact record:
 ![](http://fountaintribe.com/images/hebrewextension_wiki/deceased_contact.png)
 
 NOTES: Since the deceased are standard CiviCRM contacts, you can import them using the standard CiviCRM import tools. You can also use Drupal Webforms to collect information about deceased individuals related to your members/constituents.  
