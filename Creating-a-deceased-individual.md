@@ -4,7 +4,7 @@ To create a person that you want to track the yahrzeit date for, start by creati
 2. Fill in their first name, last name and any additional fields you prefer, such as nick name.
 3. In the demographics section, check the box labeled "is deceased" then fill in the English date of death.
 ![](http://fountaintribe.com/images/hebrewextension_wiki/demographics.png)
-4. In the section "Extended Date Information" **choose yes or no for "before sunset"**. See screen print:
+4. In the section "Extended Date Information" **choose yes or no for "Death Date before sunset"**. See screen print:
 ![](http://fountaintribe.com/images/hebrewextension_wiki/before_sunset.png)
 
 After saving this contact, you will see the following at the bottom of their contact record:
