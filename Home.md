@@ -20,7 +20,10 @@ Whenever you are sending emails, creating a PDF document, or editing a message t
 
 Such as:![](http://fountaintribe.com/images/hebrewextension_wiki/choosing_a_yahrzeit_token.png)
 
-### Additional data for Individual Contacts
+### Hebrew Dates for Individual Contacts
+
+At the bottom of all Individual contacts, you will see the "Hebrew Birth Dates" section
+For all deceased contacts, you will also see the "Yahrzeit Dates" section. 
 
 ![](http://fountaintribe.com/images/hebrewextension_wiki/deceased_contact.png)
 
