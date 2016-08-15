@@ -2,7 +2,7 @@
 
 ## Features 
 
-### "Yahrzeit Search"
+## "Yahrzeit Search"
 
 Click "Contacts ... Custom Searches"  then click "Yahrzeit Search"
 
@@ -14,15 +14,16 @@ The "Yahrzeit Search" is the recommended means of:
 * Sending hard-copy reminder letters to the mourners
 * Creating hard-copy lists of deceased names, mourner names to be read aloud during services
 
-### Tokens
+## Tokens
 
 Whenever you are sending emails, creating a PDF document, or editing a message template there is a button in the upper right labeled "Insert Tokens".  Click on "Insert Tokens" then scroll until you see the section "Yahrzeits for this Mourner" 
 
 Such as:![](http://fountaintribe.com/images/hebrewextension_wiki/choosing_a_yahrzeit_token.png)
 
-### Hebrew Dates for Individual Contacts
+## Hebrew Dates for Individual Contacts
 
 At the bottom of all Individual contacts, you will see the "Hebrew Birth Dates" section
+
 For all deceased contacts, you will also see the "Yahrzeit Dates" section. 
 
 ![](http://fountaintribe.com/images/hebrewextension_wiki/deceased_contact.png)
