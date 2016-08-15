@@ -12,13 +12,12 @@
 ***
 **This template will produce output such as:**
 
-12 Nisan 5776
+> 12 Nisan 5776
 
-Dear Herschel Goldstein,
+> Dear Herschel Goldstein,
 
-This is to remind you the yahrzeit for Regina Barkman, your mother is approaching.
+> This is to remind you the yahrzeit for Regina Barkman, your mother is approaching.
 
-You should light a candle on: April 19, 2016 starting at sunset . Their date of death was 19 Nisan
-5771
+> You should light a candle on: April 19, 2016 starting at sunset . Their date of death was 19 Nisan
+> 5771
 
-![](http://fountaintribe.com/images/hebrewextension_wiki/sample_pdf_yahrzeit_reminder.png)
