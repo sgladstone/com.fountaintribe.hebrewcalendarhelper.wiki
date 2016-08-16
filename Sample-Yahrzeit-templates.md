@@ -18,6 +18,6 @@
 
 > This is to remind you the yahrzeit for Regina Barkman, your mother is approaching.
 
-> You should light a candle on: April 19, 2016 starting at sunset . Their date of death was 19 Nisan
+> You should light a candle on: April 15, 2017 starting at sunset . Their date of death was 19 Nisan
 > 5771
 
