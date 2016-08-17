@@ -20,7 +20,7 @@ Install this extension as you would any other CiviCRM extension.
 
 "Yahrzeit observed by"  --- "Yahrzeit observed in memory of"
 
- **Its strongly recommended** to create additional relationships types manually. See details at: https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki
+ **Its strongly recommended** to create additional relationships types manually. See details at: https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Relationship-Type-Configurations
 
 ## CiviCRM Scheduled Jobs
 
