@@ -23,6 +23,7 @@ Install this as you would any other CiviCRM extension.
 ## CiviCRM Scheduled Jobs
 
 "Call AllHebrewDates.Calculate API"   --- Recalculates all yahrzeits, Hebrew birthdays, and other observances tied to the Hebrew calendar.  This should run at least daily. It can run more frequently as preferred. 
+
 ---
 
 ## MySQL tables
