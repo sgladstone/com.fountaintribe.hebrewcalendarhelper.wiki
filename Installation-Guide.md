@@ -1,6 +1,8 @@
 Install this extension as you would any other CiviCRM extension.
 
-**Strongly Recommended**: Use "wkhtmltopdf" PDF engine instead of the PDF engine (DOMPDF) that is part of CiviCRM core. The PDF engine in CiviCRM core only supports English, and is very slow. To use "wkhtmltopdf", follow the steps at: https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Installation-for-Hebrew-in-PDF-documents
+**Strongly Recommended** Create additional relationships types manually. See details at: https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Relationship-Type-Configurations
+
+**Strongly Recommended** Use "wkhtmltopdf" PDF engine instead of the PDF engine (DOMPDF) that is part of CiviCRM core. The PDF engine in CiviCRM core only supports English, and is very slow. To use "wkhtmltopdf", follow the steps at: https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Installation-for-Hebrew-in-PDF-documents
  
 # CiviCRM Configurations created by this extension
 
@@ -19,8 +21,6 @@ Install this extension as you would any other CiviCRM extension.
 ## Custom Relationship Types
 
 "Yahrzeit observed by"  --- "Yahrzeit observed in memory of"
-
- **Its strongly recommended** to create additional relationships types manually. See details at: https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Relationship-Type-Configurations
 
 ## CiviCRM Scheduled Jobs
 
