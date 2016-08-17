@@ -1,5 +1,7 @@
 Install this as you would any other CiviCRM extension.
 
+Since the PDF engine (DOMPDF) that is part of CiviCRM core only supports English, we recommend following the steps at: https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Installation-for-Hebrew-in-PDF-documents
+ 
 # CiviCRM Configurations created by this extension
 
 ## Custom Data Sets
