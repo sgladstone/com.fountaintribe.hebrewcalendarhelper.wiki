@@ -2,4 +2,4 @@ The extension is designed for the entire Jewish community and anyone else who is
 
 When testing and developing this extension, the work shared at HebCal (http://www.hebcal.com/) was used a guide. HebCal.com was developed by [Danny Sadinoff](http://danny.sadinoff.com/) as a Unix/Linux program. Then was later updated for the web by [Michael J. Radwin](http://www.radwin.org/michael/). 
 
-Since this extension is written in the PHP programming language, it uses core PHP functions for Hebrew date conversions ( http://php.net/manual/en/function.jdtojewish.php)   Did you know all modern versions of PHP (starting with PHP version 3) were developed in Israel? learn more at [PHP history on Wikipedia](https://en.wikipedia.org/wiki/Zend_Technologies)  
+Since this extension is written in the PHP programming language, it uses core PHP functions for Hebrew date conversions (http://php.net/manual/en/function.jdtojewish.php)   Did you know all modern versions of PHP (starting with PHP version 3) were developed in Israel? learn more at [PHP history on Wikipedia](https://en.wikipedia.org/wiki/Zend_Technologies)  
