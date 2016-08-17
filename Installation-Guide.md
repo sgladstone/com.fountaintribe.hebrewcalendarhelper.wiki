@@ -1,5 +1,7 @@
 Install this as you would any other CiviCRM extension.
 
+# Features provided
+
 ## Custom Tokens
 
 ### In the token section "Today"
