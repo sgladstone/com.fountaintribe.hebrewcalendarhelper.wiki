@@ -9,9 +9,10 @@
 * Individuals celebrating a Hebrew birthday in exactly Y days. (Use the Advanced search to search on the custom field "Next Hebrew Birthday", and create the smart group on those results.) 
 
 2) Make sure you have a CiviCRM message templates
-     * Your yahrzeit message template should use the tokens from this extension for X days. (X needs to match the number you used in the previous step.)
 
-    * Your birthday message template should use the token "Next Hebrew Birthday"
+* Your yahrzeit message template should use the tokens from this extension for X days. (X needs to match the number you used in the previous step.)
+
+* Your birthday message template should use the token "Next Hebrew Birthday"
 
 3) Install the latest versions of the following extensions:
 
