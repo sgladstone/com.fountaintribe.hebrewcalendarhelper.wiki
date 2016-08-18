@@ -3,13 +3,15 @@
 **Follow these steps:**
 
 1) Make sure you have a smart group for:
-     a) Mourners observing a yahrzeit in exactly X days. (Use the custom yahrzeit search from this extension to create the smart group)
-     b) Individuals celebrating a Hebrew birthday in exactly Y days. (Use the Advanced search to search on the custom field "Next Hebrew Birthday", and create the smart group on those results.) 
+
+* Mourners observing a yahrzeit in exactly X days. (Use the custom yahrzeit search from this extension to create the smart group) 
+
+* Individuals celebrating a Hebrew birthday in exactly Y days. (Use the Advanced search to search on the custom field "Next Hebrew Birthday", and create the smart group on those results.) 
 
 2) Make sure you have a CiviCRM message templates
-     a) Your yahrzeit message template should use the tokens from this extension for X days. (X needs to match the number you used in the previous step.)
+     * Your yahrzeit message template should use the tokens from this extension for X days. (X needs to match the number you used in the previous step.)
 
-     b) Your birthday message template should use the token "Next Hebrew Birthday"
+    * Your birthday message template should use the token "Next Hebrew Birthday"
 
 3) Install the latest versions of the following extensions:
 
