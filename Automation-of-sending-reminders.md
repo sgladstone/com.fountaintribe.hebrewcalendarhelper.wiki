@@ -12,6 +12,8 @@ https://civicrm.org/extensions/civirules
 
 https://civicrm.org/extensions/e-mail-api
 
+https://civicrm.org/extensions/sms-api  (Only needed if you plan to send SMS/Text reminders)
+
 4) Go into the CiviCRM back-office and click "Administer ... CiviRules"
 
 5) Click the button "Add CiviRule"
