@@ -1,6 +1,6 @@
 ## Automated reminders for yahrzeits and Hebrew birthdays
 
-** Prerequisites:**
+**Prerequisites:**
 
 Install the latest versions of the following extensions:
 
