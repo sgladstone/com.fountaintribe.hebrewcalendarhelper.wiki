@@ -1,4 +1,4 @@
-## Automate sending reminders about upcoming yahrzeits and Hebrew birthdays
+## Automated reminders for yahrzeits and Hebrew birthdays
 
 **Follow these steps:**
 
