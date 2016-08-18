@@ -7,6 +7,7 @@
 2) Make sure you have a CiviCRM message template you like that uses the tokens from this extension for X days. (X needs to match the number you used in the previous step.)
 
 3) Install the latest versions of the following extensions:
+
 https://civicrm.org/extensions/civirules
 https://civicrm.org/extensions/e-mail-api
 
