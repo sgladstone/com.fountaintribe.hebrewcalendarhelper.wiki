@@ -9,6 +9,7 @@
 3) Install the latest versions of the following extensions:
 
 https://civicrm.org/extensions/civirules
+
 https://civicrm.org/extensions/e-mail-api
 
 4) Go into the CiviCRM back-office and click "Administer ... CiviRules"
