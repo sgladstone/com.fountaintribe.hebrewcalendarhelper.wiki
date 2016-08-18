@@ -8,6 +8,6 @@
 
 [Creating relationships between mourners and deceased](https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Creating-Relationships-between-mourners-and-deceased)
 
-[Automating reminders](https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Automated--reminders)
+[Automated reminders](https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Automated--reminders)
 
 [Background](https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Background)
