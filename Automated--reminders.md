@@ -1,5 +1,15 @@
 ## Automated reminders for yahrzeits and Hebrew birthdays
 
+** Prerequisites:**
+
+Install the latest versions of the following extensions:
+
+https://civicrm.org/extensions/civirules
+
+https://civicrm.org/extensions/e-mail-api
+
+https://civicrm.org/extensions/sms-api  (Only needed if you plan to send SMS/Text reminders)
+
 **Follow these steps:**
 
 1) Make sure you have 2 smart groups:
@@ -14,22 +24,14 @@
 
 * Your birthday message template should use the token "Next Hebrew Birthday"
 
-3) Install the latest versions of the following extensions:
+3) Go into the CiviCRM back-office and click "Administer ... CiviRules"
 
-https://civicrm.org/extensions/civirules
+4) Click the button "Add CiviRule"
 
-https://civicrm.org/extensions/e-mail-api
-
-https://civicrm.org/extensions/sms-api  (Only needed if you plan to send SMS/Text reminders)
-
-4) Go into the CiviCRM back-office and click "Administer ... CiviRules"
-
-5) Click the button "Add CiviRule"
-
-6) Make sure your rule matches the screen print below: (use the smart group and template from steps 1 and 2 above)
+5) Make sure your rule matches the screen print below: (use the smart group and template from steps 1 and 2 above)
 ![](http://fountaintribe.com/images/hebrewextension_wiki/civirule_yah.png)
 
-7) Repeat steps 5 & 6 for each type of reminder you want to send. 
+6) Repeat steps 4 and 5 for each type of reminder you want to send. 
 
 
 
