@@ -14,4 +14,6 @@ https://civicrm.org/extensions/e-mail-api
 
 5) Click the button "Add CiviRule"
 
-6) Make sure your rule matches my screen print below:
+6) Make sure your rule matches the screen print below:
+![](http://fountaintribe.com/images/hebrewextension_wiki/civirule_yah.png)
+
