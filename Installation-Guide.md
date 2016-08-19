@@ -2,7 +2,7 @@ Install this extension as you would any other CiviCRM extension.
 
 **Strongly Recommended** Create additional relationships types manually. See details at: https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Relationship-Type-Configurations
 
-**Strongly Recommended** Use "wkhtmltopdf" PDF engine instead of the PDF engine (DOMPDF) that is part of CiviCRM core. The PDF engine in CiviCRM core only supports English, and is very slow. To use "wkhtmltopdf", follow the steps at: https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Installation-for-Hebrew-in-PDF-documents
+**Optional** If you plan to use Hebrew in a PDF document, then use "wkhtmltopdf" PDF engine instead of the PDF engine (DOMPDF) that is part of CiviCRM core. The PDF engine in CiviCRM core only supports English, and is very slow. To use "wkhtmltopdf", follow the steps at: https://github.com/sgladstone/com.fountaintribe.hebrewcalendarhelper/wiki/Installation-for-Hebrew-in-PDF-documents    Keep in mind in CiviCRM version 4.7.x, you can produce Microsoft Word and OpenOffice documents, in addition to PDF.
  
 # CiviCRM Configurations created by this extension
 
