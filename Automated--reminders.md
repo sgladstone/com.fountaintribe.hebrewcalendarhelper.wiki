@@ -14,7 +14,7 @@ https://civicrm.org/extensions/sms-api  (Only needed if you plan to send SMS/Tex
 
 To do this:
 
-1. click "Administer ... System Settings ... Scheduled Jobs"
+1. Click "Administer ... System Settings ... Scheduled Jobs"
 
 2. Scroll down until you see the job named "Rebuild Smart Group Cache"
 
