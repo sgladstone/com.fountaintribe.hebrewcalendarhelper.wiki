@@ -1,6 +1,6 @@
 ## Automated reminders for yahrzeits and Hebrew birthdays
 
-**Prerequisites:**
+** Extension Prerequisites:**
 
 Install the latest versions of the following extensions:
 
@@ -13,6 +13,7 @@ https://civicrm.org/extensions/sms-api  (Only needed if you plan to send SMS/Tex
 **Smart Group caching:** Make sure the CRM scheduled job that forces the smart group cache to refresh is running frequently. (I suggest hourly).
 
 To do this:
+
 1. click "Administer ... System Settings ... Scheduled Jobs"
 
 2. Scroll down until you see the job named "Rebuild Smart Group Cache"
