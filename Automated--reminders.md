@@ -8,7 +8,10 @@ Install the latest versions of the following extensions:
 
 * https://civicrm.org/extensions/e-mail-api
 
-* (Optional) https://civicrm.org/extensions/sms-api  (Only needed if you plan to send SMS/Text reminders. This also requires installation and configuration of a SMS provider extension.)
+* Optional, only needed if you want to send SMS/Text reminders
+
+** Follow steps at: https://wiki.civicrm.org/confluence/display/CRMDOC/Setting+up+a+SMS+Provider+for+CiviSMS 
+** install extension https://civicrm.org/extensions/sms-api 
 
 **Smart Group caching:** Make sure the CRM scheduled job that forces the smart group cache to refresh is running frequently. (I suggest hourly).
 
