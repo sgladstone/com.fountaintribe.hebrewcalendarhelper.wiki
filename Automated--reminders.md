@@ -24,7 +24,7 @@ To do this:
 If the smart group "yahrzeits observed in extactly X days" is stale, then the reminders will not be what you expect. 
 For more smart group details, see https://wiki.civicrm.org/confluence/display/CRMDOC/Smart+group+testing   
 
-**Follow these steps:**
+**Create your reminder rules**
 
 1) Make sure you have 2 smart groups:
 
