@@ -10,7 +10,18 @@ https://civicrm.org/extensions/e-mail-api
 
 https://civicrm.org/extensions/sms-api  (Only needed if you plan to send SMS/Text reminders)
 
-**Smart Group caching:** Make sure the CRM scheduled job that forces the smart group cache to refresh is running frequently. (I suggest hourly). (https://wiki.civicrm.org/confluence/display/CRMDOC/Smart+group+testing)   If the smart group "yahrzeits observed in extactly X days" is stale, then the reminders will not be what you expect. 
+**Smart Group caching:** Make sure the CRM scheduled job that forces the smart group cache to refresh is running frequently. (I suggest hourly).
+
+To do this:
+1. click "Administer ... System Settings ... Scheduled Jobs"
+
+2. Scroll down until you see the job named "Rebuild Smart Group Cache"
+
+3. Verify that job matches this screen print:
+![](http://fountaintribe.com/images/hebrewextension_wiki/crm_scheduled_job_smartgroups.png)
+
+If the smart group "yahrzeits observed in extactly X days" is stale, then the reminders will not be what you expect. 
+For more smart group details, see https://wiki.civicrm.org/confluence/display/CRMDOC/Smart+group+testing   
 
 **Follow these steps:**
 
