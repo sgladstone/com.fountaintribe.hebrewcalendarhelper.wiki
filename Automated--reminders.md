@@ -4,7 +4,7 @@
 
 Install the latest versions of the following extensions:
 
-https://civicrm.org/extensions/civirules
+https://civicrm.org/extensions/civirules (This adds 2 CiviCRM scheduled jobs, verify they are active)
 
 https://civicrm.org/extensions/e-mail-api
 
