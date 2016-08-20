@@ -21,7 +21,7 @@ To do this:
 3. Verify that job matches this screen print:
 ![](http://fountaintribe.com/images/hebrewextension_wiki/crm_scheduled_job_smartgroups.png)
 
-If the smart group "yahrzeits observed in exactly X days" is stale, then the reminders will not be what you expect. 
+If the smart group "Mourners observing a yahrzeit in exactly X days" is stale, then the reminders will not be what you expect. 
 For more smart group details, see https://wiki.civicrm.org/confluence/display/CRMDOC/Smart+group+testing   
 
 **Create your reminder rules**
