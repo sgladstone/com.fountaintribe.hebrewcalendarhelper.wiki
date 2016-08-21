@@ -1,8 +1,8 @@
 ## Automated reminders for yahrzeits and Hebrew birthdays
 
-**Extension Prerequisites**
+# Prerequisites
 
-Install the latest versions of the following extensions:
+## Install the latest versions of the following extensions:
 
 * https://civicrm.org/extensions/civirules (This adds 2 CiviCRM scheduled jobs, verify they are active)
 
@@ -12,7 +12,7 @@ Install the latest versions of the following extensions:
  * Follow steps at: https://wiki.civicrm.org/confluence/display/CRMDOC/Setting+up+a+SMS+Provider+for+CiviSMS 
  * install extension https://civicrm.org/extensions/sms-api 
 
-## Smart Group caching ##
+## Verify Smart Group refresh
  Make sure the CRM scheduled job that forces the smart group cache to refresh is running frequently. (I suggest hourly).
 
 To do this:
@@ -27,7 +27,7 @@ To do this:
 If the smart group "Mourners observing a yahrzeit in exactly X days" is stale, then the reminders will not be what you expect. 
 For more smart group details, see https://wiki.civicrm.org/confluence/display/CRMDOC/Smart+group+testing   
 
-## Create your reminder rules ##
+# Create your reminder rules #
 
 1) Make sure you have 2 smart groups:
 
