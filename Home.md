@@ -32,5 +32,4 @@ For all deceased contacts, you will also see the "Yahrzeit Dates" section.
 
 # Related Documentation
 
-![CiviShul Cookbook](https://wiki.civicrm.org/confluence/display/CRMDOC/CiviShul+Cookbook)
-
+[CiviShul Cookbook](https://wiki.civicrm.org/confluence/display/CRMDOC/CiviShul+Cookbook)
