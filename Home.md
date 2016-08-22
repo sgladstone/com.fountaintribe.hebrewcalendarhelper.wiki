@@ -30,6 +30,7 @@ For all deceased contacts, you will also see the "Yahrzeit Dates" section.
 
 ![](http://fountaintribe.com/images/hebrewextension_wiki/deceased_contact.png)
 
+# Related Documentation
 
-
+![CiviShul Cookbook](https://wiki.civicrm.org/confluence/display/CRMDOC/CiviShul+Cookbook)
 
