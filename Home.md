@@ -18,7 +18,7 @@ The "Yahrzeit Search" is the recommended means of:
 
 ## Tokens
 
-Whenever you are sending emails, creating a PDF document, or editing a message template: Look for a button in the upper right labeled "Insert Tokens".  Click on "Insert Tokens" then scroll until you see the section "Yahrzeits for this Mourner" 
+Whenever you are sending emails, creating a PDF document, or editing a message template: Look for a button in the upper right labeled "Insert Tokens".  Click on "Insert Tokens" then scroll until you see the section "Yahrzeits for this Mourner". (Notice: tokens are not aware of your search filters, so make sure your search filters make sense for the tokens you use)
 
 Such as:![](http://fountaintribe.com/images/hebrewextension_wiki/choosing_a_yahrzeit_token.png)
 
