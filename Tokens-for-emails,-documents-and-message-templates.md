@@ -27,3 +27,6 @@
 "Erev (evening) of the Shabbat after yahrzeit in exactly X days"
 
 "Morning of the Shabbat after yahrzeit in exactly X days"
+
+The tokens above also repeat with " during current month", "during next month", "2 months from now", "during current week", "during next week", "2 weeks from now", etc.   Keep in mind when using 'week' type tokens, the week starts on Sunday. 
+ 
