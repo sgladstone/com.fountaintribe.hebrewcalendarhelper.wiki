@@ -4,13 +4,9 @@
 
 ## Install the latest versions of the following extensions:
 
-* https://civicrm.org/extensions/civirules (This adds 2 CiviCRM scheduled jobs, verify they are active)
+* https://github.com/sgladstone/com.fountaintribe.scheduledcommunication/tree/1.4
 
 * https://civicrm.org/extensions/e-mail-api
-
-* Optional, only needed if you want to send SMS/Text reminders
- * Follow steps at: https://wiki.civicrm.org/confluence/display/CRMDOC/Setting+up+a+SMS+Provider+for+CiviSMS 
- * install extension https://civicrm.org/extensions/sms-api 
 
 ## Verify Smart Group refresh
  Make sure the CRM scheduled job that forces the smart group cache to refresh is running frequently. (I suggest hourly).
@@ -41,14 +37,15 @@ For more smart group details, see https://wiki.civicrm.org/confluence/display/CR
 
 * Your birthday message template should use the token "Next Hebrew Birthday"
 
-3) Go into the CiviCRM back-office and click "Administer ... CiviRules"
+3) Go into the CiviCRM back-office and click "Administer ... System Settings ... Scheduled Jobs"
 
-4) Click the button "Add CiviRule"
+4) Look for the one  "**Call Email2Each.Sendemails API (Daily)**
+_Sends an email to each contact _"
 
-5) Make sure your rule matches the screen print below: (use the smart group and template from steps 1 and 2 above)
-![](http://fountaintribe.com/images/hebrewextension_wiki/civirule_yah.png)
+5) Make sure that scheduled job is enabled and matches the screen print below: (use the smart group and template from steps 1 and 2 above)
 
-6) Repeat steps 4 and 5 for each type of reminder you want to send. 
+
+6) Create addtional scheduled jobs (as described in steps 4 and 5) for each type of reminder you want to send. 
 
 
 
