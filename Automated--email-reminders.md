@@ -1,4 +1,4 @@
-## Automated reminders for yahrzeits and Hebrew birthdays
+## Automated email reminders for yahrzeits and Hebrew birthdays
 
 # Prerequisites
 
