@@ -40,7 +40,7 @@ For more smart group details, see https://wiki.civicrm.org/confluence/display/CR
 3) Go into the CiviCRM back-office and click "Administer ... System Settings ... Scheduled Jobs"
 
 4) Look for the one  "**Call Email2Each.Sendemails API (Daily)**
-_Sends an email to each contact _"
+Sends an email to each contact "
 
 5) Make sure that scheduled job is enabled and matches the screen print below: (use the smart group and template from steps 1 and 2 above)
 ![](http://fountaintribe.com/images/hebrewextension_wiki/scheduled_job_parms.png)
