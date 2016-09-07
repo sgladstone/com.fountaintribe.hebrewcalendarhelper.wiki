@@ -43,9 +43,10 @@ For more smart group details, see https://wiki.civicrm.org/confluence/display/CR
 _Sends an email to each contact _"
 
 5) Make sure that scheduled job is enabled and matches the screen print below: (use the smart group and template from steps 1 and 2 above)
+![](http://fountaintribe.com/images/hebrewextension_wiki/scheduled_job_parms.png)
 
 
-6) Create addtional scheduled jobs (as described in steps 4 and 5) for each type of reminder you want to send. 
+6) Create additional scheduled jobs (as described in steps 4 and 5) for each type of reminder you want to send. 
 
 
 
