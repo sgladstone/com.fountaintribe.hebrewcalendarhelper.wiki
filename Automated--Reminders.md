@@ -4,7 +4,7 @@
 
 ## Install the latest versions of the following extensions:
 
-* https://github.com/sgladstone/com.fountaintribe.scheduledcommunication/tree/1.4
+* https://civicrm.org/extensions/scheduled-communication
 
 * https://civicrm.org/extensions/e-mail-api
 
