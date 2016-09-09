@@ -25,7 +25,7 @@ Such as:![](http://fountaintribe.com/images/hebrewextension_wiki/choosing_a_yahr
 The list of tokens is:
 * {yahrzeit.deceased_name___day_7}  - 'Name of Deceased in exactly 7 days'
 * {yahrzeit.english_date___day_7}  -  'English Yarzeit Date (evening) in exactly 7 days'
-			'yahrzeit.morning_format_english___day_7' => 'English Yahrzeit Date (morning) in exactly 7 days',
+* yahrzeit.morning_format_english___day_7' => 'English Yahrzeit Date (morning) in exactly 7 days',
 			'yahrzeit.hebrew_date___day_7' => 'Hebrew Yahrzeit Date in exactly 7 days',	
 			'yahrzeit.dec_death_english_date___day_7' => 'English Date of Death in exactly 7 days',
 			'yahrzeit.dec_death_hebrew_date___day_7' => 'Hebrew Date of Death in exactly 7 days',
