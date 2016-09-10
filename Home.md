@@ -34,6 +34,8 @@ The list of tokens:
 * {yahrzeit.shabbat_morning_before___day_7} - 'Morning of the Shabbat before yahrzeit in exactly 7 days'
 * {yahrzeit.erev_shabbat_after___day_7} - 'Erev (evening) of the Shabbat after yahrzeit in exactly 7 days'
 * {yahrzeit.shabbat_morning_after___day_7} - 'Morning of the Shabbat after yahrzeit in exactly 7 days'
+* {yahrzeit.parashat_shabbat_before___day_7} - 'Parashat of the Shabbat before yahrzeit in exactly 7 days'
+* {yahrzeit.parashat_shabbat_after___day_7} - 'Parashat of the Shabbat after yahrzeit in exactly 7 days'
 
 Note: The number 7 in the token can be changed to any valid integer. Such as {yahrzeit.deceased_name___day_20}
 
