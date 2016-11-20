@@ -26,9 +26,10 @@ The list of tokens:
 * {yahrzeit.deceased_name___day_7}  - 'Name of Deceased in exactly 7 days'
 * {yahrzeit.english_date___day_7}  -  'English Yarzeit Date (evening) in exactly 7 days'
 * {yahrzeit.morning_format_english___day_7} - 'English Yahrzeit Date (morning) in exactly 7 days'
-* {yahrzeit.hebrew_date___day_7} - 'Hebrew Yahrzeit Date in exactly 7 days'
+* {yahrzeit.hebrew_date___day_7} - 'Hebrew Yahrzeit Date in exactly 7 days, transliterated'
+* {yahrzeit.hebrew_date_hebrew___day_7} - 'Hebrew Yahrzeit Date in exactly 7 days, uses Hebrew letters'
 * {yahrzeit.dec_death_english_date___day_7} - 'English Date of Death in exactly 7 days'
-* {yahrzeit.dec_death_hebrew_date___day_7} - 'Hebrew Date of Death in exactly 7 days'
+* {yahrzeit.dec_death_hebrew_date___day_7} - 'Hebrew Date of Death in exactly 7 days, transliterated'
 * {yahrzeit.relationship_name___day_7}  - 'Relationship of Deceased to Mourner in exactly 7 days'
 * {yahrzeit.erev_shabbat_before___day_7} - 'Erev (evening) of the Shabbat before yahrzeit in exactly 7 days'
 * {yahrzeit.shabbat_morning_before___day_7} - 'Morning of the Shabbat before yahrzeit in exactly 7 days'
@@ -38,6 +39,8 @@ The list of tokens:
 * {yahrzeit.parashat_shabbat_after___day_7} - 'Parashat of the Shabbat after yahrzeit in exactly 7 days'
 
 Note: The number 7 in the token can be changed to any valid integer. Such as {yahrzeit.deceased_name___day_20}
+
+Also the word 'day' can be changed to 'week' or 'month'
 
 ## Hebrew Dates for Individual Contacts
 
