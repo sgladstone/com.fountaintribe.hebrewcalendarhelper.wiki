@@ -4,4 +4,4 @@ When testing and developing this extension, the open source work shared by HebCa
 
 Since this extension is written in the PHP programming language, it uses core PHP functions for Hebrew date conversions (http://php.net/manual/en/function.jdtojewish.php)   Did you know most modern versions of PHP (starting with PHP version 3) were developed in Israel? Learn more at [PHP history on Wikipedia](https://en.wikipedia.org/wiki/Zend_Technologies)  
 
-For getting Torah readings (Parashat ha-Shavua) information, this extension calls the HebCal.com APIs.
+For getting Torah readings (Parashat ha-Shavua) and holiday information, this extension calls the HebCal.com APIs.
