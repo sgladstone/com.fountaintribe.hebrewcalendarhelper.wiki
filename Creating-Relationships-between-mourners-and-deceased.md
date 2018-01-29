@@ -24,7 +24,7 @@ OR
 3. Choose the "parent of ..." relationship type and the other contact is the mourner.
 
 An example of a deceased contact:
-![](http://fountaintribe.com/images/hebrewextension_wiki/deceased_relationships.png)
+![](http://www2.fountaintribe.com/images/hebrewextension_wiki/deceased_relationships.png)
 
 ## Relationships and Gender
 In the yahrzeit tokens for reminders, the "relationship" token will say "mother" or "father" instead of "parent" as long as the gender of the deceased is known. Another example: the token will say "sister" or "brother" instead of "sibling" as long as the gender of the deceased is known.   
