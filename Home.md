@@ -20,7 +20,7 @@ The "Yahrzeit Search" is the recommended means of:
 
 Whenever you are sending emails, creating a PDF document, or editing a message template: Look for a button in the upper right labeled "Insert Tokens".  Click on "Insert Tokens" then scroll until you see the section "Yahrzeits for this Mourner". (Notice: tokens are not aware of your search filters, so make sure your search filters make sense for the tokens you use)
 
-Such as:![](http://fountaintribe.com/images/hebrewextension_wiki/choosing_a_yahrzeit_token.png)
+Such as:![](http://www2.fountaintribe.com/images/hebrewextension_wiki/choosing_a_yahrzeit_token.png)
 
 The list of tokens:
 * {yahrzeit.deceased_name___day_7}  - 'Name of Deceased in exactly 7 days'
@@ -48,7 +48,7 @@ At the bottom of all Individual contacts, you will see the "Hebrew Birth Dates" 
 
 For all deceased contacts, you will also see the "Yahrzeit Dates" section. 
 
-![](http://fountaintribe.com/images/hebrewextension_wiki/deceased_contact.png)
+![](http://www2.fountaintribe.com/images/hebrewextension_wiki/deceased_contact.png)
 
 # Related Documentation
 
