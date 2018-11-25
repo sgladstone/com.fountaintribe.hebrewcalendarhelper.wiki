@@ -24,7 +24,7 @@ To do this:
 2. Scroll down until you see the job named "Rebuild Smart Group Cache"
 
 3. Verify that job matches this screen print:
-![](http://www2.fountaintribe.com/images/hebrewextension_wiki/crm_scheduled_job_smartgroups.png)
+![](http://hebrewextension-wiki.s3-website.us-east-2.amazonaws.com/crm_scheduled_job_smartgroups.png)
 
 If the smart group "Mourners observing a yahrzeit in exactly X days" is stale, then the reminders will not be what you expect. 
 For more smart group details, see https://wiki.civicrm.org/confluence/display/CRMDOC/Smart+group+testing   
