@@ -24,7 +24,7 @@ To do this:
 2. Scroll down until you see the job named "Rebuild Smart Group Cache"
 
 3. Verify that job matches this screen print:
-![](http://hebrewextension-wiki.s3-website.us-east-2.amazonaws.com/crm_scheduled_job_smartgroups.png)
+![](http://extensionswiki.fountaintribe.com/hebrewcalendar/crm_scheduled_job_smartgroups.png)
 
 If the smart group "Mourners observing a yahrzeit in exactly X days" is stale, then the reminders will not be what you expect. 
 For more smart group details, see https://wiki.civicrm.org/confluence/display/CRMDOC/Smart+group+testing   
@@ -49,7 +49,7 @@ For more smart group details, see https://wiki.civicrm.org/confluence/display/CR
 Sends an email to each contact "
 
 5) Make sure that scheduled job is enabled and matches the screen print below: (use the smart group and template from steps 1 and 2 above)
-![](http://hebrewextension-wiki.s3-website.us-east-2.amazonaws.com/scheduled_job_parms.png)
+![](http://extensionswiki.fountaintribe.com/hebrewcalendar/scheduled_job_parms.png)
 
 
 6) Create additional scheduled jobs (as described in steps 4 and 5) for each type of reminder you want to send. 
