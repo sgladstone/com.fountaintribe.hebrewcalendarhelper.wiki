@@ -12,7 +12,7 @@
 
 * Details at: https://wiki.civicrm.org/confluence/display/CRMDOC/Managing+Scheduled+Jobs
 
-* Check your CRON status at: http://something.org/civicrm/a/#/status
+* Check your CRON status at: http://example.org/civicrm/a/#/status
 
 ## Verify Smart Group refresh
  Make sure the CRM scheduled job that forces the smart group cache to refresh is running frequently. (I suggest hourly).
