@@ -80,8 +80,11 @@ Now each time the scheduled job runs, the person from step 5 will get an email w
 
 7) Review the PDF. 
 
-8) Print the PDF and mail the reminders using snail mail. 
+8) Print the PDF and mail the reminders via snail mail. 
 
+For example: Let's say the scheduled job is set to use a smart group for yahrzeits in exactly 15 days.
+
+If there are 25 people observing a yahrzeit in exactly 15 days, then "officemanager@example.org" will get an email with 1 PDF. That 1 PDF attachment containing the reminder letters for all 25 mourners.   In a larger organization, "officemanager@example.org" will likely get an email daily, each with one PDF attached.    They could print and mail the reminders immediately upon receiving the email, or they could wait a few days and print and mail a bunch.    In a smaller organization, "officemanager@example.org" would get an email with a PDF attachment infrequently, as many days there are no yahrzeits at all. 
 
 
 
