@@ -33,14 +33,14 @@ For more smart group details, see https://wiki.civicrm.org/confluence/display/CR
 
 # Create your reminder rules #
 
-1) Make sure you have 2 smart groups:
-
+1) Make sure you have a smart group. 
+Examples:
 * Mourners observing a yahrzeit in exactly X days. (Use the custom yahrzeit search from this extension to create the smart group) 
 
 * Individuals celebrating a Hebrew birthday in exactly Y days. (Use the Advanced search to search on the custom field "Next Hebrew Birthday", and create the smart group on those results.) 
 
-2) Make sure you have 2 CiviCRM message templates
-
+2) Make sure you have a CiviCRM message template.
+Some examples:
 * Your yahrzeit message template should use the tokens from this extension for X days. (X needs to match the number you used in the previous step.)
 
 * Your birthday message template should use the token "Next Hebrew Birthday"
@@ -58,7 +58,7 @@ Sends an email to each contact "
 
 # Automated reminders via snail mail
 
-Some people prefer getting snail mail ( ie hard copy mail via the postal service). This could be because they do not have an email address, or simply they prefer hard copy.  Yet you still want to automate as much as this process as possible. ( you still have to pick up the reminders from your printer, and put them into envelopes.  This extension is not a miracle worker. 
+Some people prefer getting snail mail (ie hard copy mail via the postal service). This could be because they do not have an email address, or simply they prefer hard copy.  Yet you still want to automate as much as this process as possible. ( you still have to pick up the reminders from your printer, and put them into envelopes.  This extension is not a miracle worker. 
 
 You will still need to follow steps 1-2 above (ie make sure you have an appropriate smart group and message template)
 1) Make sure you have a smart group.
