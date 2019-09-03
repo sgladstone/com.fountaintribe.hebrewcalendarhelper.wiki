@@ -8,6 +8,8 @@
 
 * https://civicrm.org/extensions/e-mail-api
 
+* https://civicrm.org/extensions/pdf-creation-api
+
 ## Verify CiviCRM CRON is set up properly
 
 * Details at: https://wiki.civicrm.org/confluence/display/CRMDOC/Managing+Scheduled+Jobs
