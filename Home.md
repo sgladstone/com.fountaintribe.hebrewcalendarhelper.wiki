@@ -53,7 +53,7 @@ For all deceased contacts, you will also see the "Yahrzeit Dates" section.
 ## Configuration Settings
 
 To configure the settings for this extension, go to 
-<your CiviCRM site>/civicrm/fountaintribe/hebrewcalendarhelperconfig
+http://yourCiviCRMsite.org/civicrm/fountaintribe/hebrewcalendarhelperconfig
 
 # Related Documentation
 
