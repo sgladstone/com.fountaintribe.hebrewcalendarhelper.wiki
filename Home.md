@@ -50,6 +50,11 @@ For all deceased contacts, you will also see the "Yahrzeit Dates" section.
 
 ![](http://extensionswiki.fountaintribe.com/hebrewcalendar/deceased_contact.png)
 
+## Configuration Settings
+
+To configure the settings for this extension, go to 
+http://example.org/civicrm/fountaintribe/hebrewcalendarhelperconfig
+
 # Related Documentation
 
 [CiviShul Cookbook](https://wiki.civicrm.org/confluence/display/CRMDOC/CiviShul+Cookbook)
